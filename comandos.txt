@@ -1,0 +1,4 @@
+# Para arrancar el server
+mkdocs serve --livereload
+
+Esta instalado el material for mkdocs https://squidfunk.github.io/mkdocs-material/customization/
