@@ -1,3 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://martinferrari.github.io/NOMBRE_REPO/</loc>
+         <lastmod>2026-05-06</lastmod>
+    </url>
+    <url>
+         <loc>https://martinferrari.github.io/NOMBRE_REPO/internacion/</loc>
+         <lastmod>2026-05-06</lastmod>
+    </url>
+    <url>
+         <loc>https://martinferrari.github.io/NOMBRE_REPO/pacientes/</loc>
+         <lastmod>2026-05-06</lastmod>
+    </url>
+    <url>
+         <loc>https://martinferrari.github.io/NOMBRE_REPO/recupero/</loc>
+         <lastmod>2026-05-06</lastmod>
+    </url>
+    <url>
+         <loc>https://martinferrari.github.io/NOMBRE_REPO/usuarios/</loc>
+         <lastmod>2026-05-06</lastmod>
+    </url>
 </urlset>
