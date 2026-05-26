@@ -13,8 +13,8 @@ El resto de los campos son opcionales.
 ![int_modal_servicio](img/internacion/int_modal_servicio.png)
 
 ---
-## Crear de Áreas
-!!! note ""
+## Crear Áreas
+??? note "Nota"
     Las áreas son habitaciones dentro de un servicio.  
 
 Ir al menú **Configuración** y elegir **Áreas**.
@@ -36,7 +36,7 @@ Dentro de **Internación** ingresar a **Servicio/Área**.
 ![int_modal_servicio](img/internacion/int_menu_serv_area.png)  
 Luego, buscar el servicio “Unidad critica CF” y el área “Box 2 CF y hacer clic en botón **Nuevo**.   
 ![int_modal_servicio](img/internacion/int_serv_area.png)  
-!!! note ""
+!!! note "Nota"
     Al hacer esto, se asocia un depósito al servicio.  
 
 Completar los datos del modal.  
@@ -68,7 +68,7 @@ Completar los campos del modal para crear una cama.
 Es una buena práctica que el nombre de las camas esté numerado (Ejemplo: Cama 01, Cama 02, etc.) ya que luego las camas se muestran ordenadas alfabéticamente.
 Los atributos son opcionales y sirven para indicar el tipo de cama.
 
-!!! note ""
+!!! note "Nota"
     Por el momento no existe en el sistema un ABM de atributos.
 
 En cuanto a los parámetros Activa y Bloquear, sirven para determinar si la cama se mostrará y si se puede asignar un paciente o no.
@@ -82,7 +82,7 @@ Si se selecciona **Bloquear**, se deberá seleccionar un motivo de bloqueo de ca
 
 ![int_modal_servicio](img/internacion/int_modal_cama.png)  
 
-!!! note ""
+!!! note "Nota"
     Los motivos de bloqueo de cama se pueden configurar desde su ABM ingresando a Gestión administrativa/Configuración/Internación/Motivo bloqueo camas.
     
 ---
@@ -92,7 +92,7 @@ Para internar un paciente, ir a **Gestión Administrativa/Internación/Admisión
 ![int_modal_servicio](img/internacion/int_menu_internar.png)  
 
 Completar los filtros con el Servicio y Área deseado y hacer clic en el botón **Buscar**.  
-!!! note ""
+!!! note "Nota"
     Si el servicio no tiene áreas con camas creadas, no se muestra en el formulario de búsqueda.
 
 ![int_modal_servicio](img/internacion/int_filtros_internar.png)  
@@ -153,7 +153,7 @@ Hacer clic en el botón ![int_modal_servicio](img/internacion/boton_acciones.png
 Completar el diagnóstico en el modal.  
 ![int_modal_servicio](img/internacion/int_modal_crear_diagnostico.png)  
 
-!!! note ""
+!!! note "Nota"
     El diagnóstico es obligatorio para el alta.
 
 Seleccionar el motivo y guardar.  
@@ -187,6 +187,6 @@ Hacer clic en el botón **Acciones** del paciente que se desea dar de alta y sel
 Seleccionar fecha y hora y luego guardar.  
 ![int_modal_servicio](img/internacion/int_modal_alta_admin.png)  
 
-!!! note ""
+!!! note "Nota"
     La fecha y hora de alta de ocupación siempre deberá ser mayor a la del alta médica.
 
