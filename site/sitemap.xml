@@ -1,23 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://martinferrari.github.io/NOMBRE_REPO/</loc>
-         <lastmod>2026-05-06</lastmod>
+         <loc>https://wiki-sigho.pages.dev/</loc>
+         <lastmod>2026-09-07</lastmod>
     </url>
     <url>
-         <loc>https://martinferrari.github.io/NOMBRE_REPO/internacion/</loc>
-         <lastmod>2026-05-06</lastmod>
+         <loc>https://wiki-sigho.pages.dev/configuracion/</loc>
+         <lastmod>2026-09-07</lastmod>
     </url>
     <url>
-         <loc>https://martinferrari.github.io/NOMBRE_REPO/pacientes/</loc>
-         <lastmod>2026-05-06</lastmod>
+         <loc>https://wiki-sigho.pages.dev/escritorio_enfermeria/</loc>
+         <lastmod>2026-09-07</lastmod>
     </url>
     <url>
-         <loc>https://martinferrari.github.io/NOMBRE_REPO/recupero/</loc>
-         <lastmod>2026-05-06</lastmod>
+         <loc>https://wiki-sigho.pages.dev/escritorio_medico/</loc>
+         <lastmod>2026-09-07</lastmod>
     </url>
     <url>
-         <loc>https://martinferrari.github.io/NOMBRE_REPO/usuarios/</loc>
-         <lastmod>2026-05-06</lastmod>
+         <loc>https://wiki-sigho.pages.dev/faqs/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/gestion_admin/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/internacion/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/metabase/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/pacientes/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/recupero/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/turnos/</loc>
+         <lastmod>2026-09-07</lastmod>
+    </url>
+    <url>
+         <loc>https://wiki-sigho.pages.dev/usuarios/</loc>
+         <lastmod>2026-09-07</lastmod>
     </url>
 </urlset>

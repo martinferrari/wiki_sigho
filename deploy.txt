@@ -1,0 +1,12 @@
+hosting: cloudflare
+url dashboard: https://dash.cloudflare.com/
+login: Google
+url: https://wiki-sigho.pages.dev/
+url local: http://127.0.0.1:8000/
+
+Deploy en Cloudflare:
+Ir a Build/Workers & Pages (https://dash.cloudflare.com/e502b8e233adc95bf36bac8803520524/workers-and-pages)
+Luego seleccionar el proyecto wiki-sigho (https://dash.cloudflare.com/e502b8e233adc95bf36bac8803520524/pages/view/wiki-sigho)
+Hacer clic en el botón "Create deployment"
+Cargar la carpeta "site" desde la PC 
+Clic en botón "Save and deploy"

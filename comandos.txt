@@ -1,4 +1,9 @@
 # Para arrancar el server
 mkdocs serve --livereload
 
+# Para hacer un build
+mkdocs build
+
 Esta instalado el material for mkdocs https://squidfunk.github.io/mkdocs-material/customization/
+
+URL local: http://127.0.0.1:8000

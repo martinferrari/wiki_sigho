@@ -19,7 +19,11 @@ En el modal hacer clic en el botón **Nuevo**.
 <img src="../img/configuracion/asociar_practica.png" width="">  
 Completar los datos del modal y guardar.  
 !!! note "Nota"
-    Si se marca **Práctica por defecto**, al momento de la atención del paciente, la práctica se carga como un consumo en la atención. 
+    Si se marca **Práctica por defecto**, al momento de la atención del paciente, la práctica se carga como un consumo en la atención.  
+
+!!! warning "Improtante"
+    Para que la práctica aparezca disponible al momento de crear una agenda de tipo **Práctica**, en el campo "Práctica por defecto" debe seleccionarse **NO**.       
+
 <img src="../img/configuracion/asociar_practica2.png" width="">  
 
 

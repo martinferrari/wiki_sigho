@@ -1,5 +1,5 @@
 site_name: SIGHO 4.0
-site_url: https://martinferrari.github.io/NOMBRE_REPO/
+site_url: https://wiki-sigho.pages.dev/
 
 nav:
   - Inicio: index.md
@@ -9,11 +9,15 @@ nav:
   - Recupero de gastos: recupero.md
   - Configuración: configuracion.md
   - FAQs: faqs.md
+  - Turnos: turnos.md
+  - Escritorio médico: escritorio_medico.md
+  - Escritorio enfermería: escritorio_enfermeria.md
+  # - Metabase: metabase.md
 
 theme:
   name: material
   language: es
-  logo: img/logo.png
+  logo: img/logos.png
   features:
     - navigation.instant
     - navigation.sections
@@ -22,21 +26,7 @@ theme:
     - navigation.path
     - search.highlight
     - search.share
-
-  palette:
-    # - scheme: default
-    #   primary: blue
-    #   accent: blue
-    #   toggle:
-    #     icon: material/weather-night
-    #     name: Modo oscuro
-
-    # - scheme: slate
-    #   primary: blue
-    #   accent: blue
-    #   toggle:
-    #     icon: material/weather-sunny
-    #     name: Modo claro
+    # - search.suggest
 
 plugins:
   - search
@@ -48,6 +38,11 @@ markdown_extensions:
   - pymdownx.tabbed:          #tabs
       alternate_style: true   #tabs
   - pymdownx.details          #notas desplegables
+  - attr_list
 
 extra_css:
   - css/style.css
+
+extra_javascript:
+  - js/medium-zoom.min.js
+  - js/zoom.js  

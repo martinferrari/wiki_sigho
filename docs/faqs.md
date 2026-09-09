@@ -17,3 +17,16 @@ Se abre un modal donde se muestra la información de internación.
 
 ## Se pueden agregar especialidades?
 No. Si bien existe un ABM de especialidades, éstas se cargan de acuerdo al SISA. En caso de necesitar una especialidad inexistente, se puede solicitar al Ministerio de Desarrollo Humano.
+
+## Como ver las recetas de un paciente (FALTA)
+En la HC, en general o cronologico (ampliar con imagenes)
+
+## Como ver movimientos de medicamentos
+Para ver los movimientos de medicamentos (stock inicial, ingresos por remito, ajustes, recetados), ingresar al menu **Gestion Departamental** y elegir **Stock Medicamentos**. 
+Luego ir a **Medicamentos/Insumos**, hacer clic en el botón acciones del medicamento deseado y elegir la opcion **Movimientos**.
+
+## Como hacer ajustes de stock de medicamentos
+Para ver realizar ajustes de stock de medicamentos, ingresar al menu **Gestion Departamental** y elegir **Stock Medicamentos**. 
+Luego ir a **Medicamentos/Insumos**, hacer clic en el botón acciones del medicamento deseado y elegir la opcion **Ajustes**.
+!!! note "Nota"
+    Esta opción es util cuando se entregan medicamentos a pacientes sin turno o sin receta.
